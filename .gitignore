@@ -1,0 +1,72 @@
+# ---------------------------
+# Python
+# ---------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.pickle
+
+# ---------------------------
+# Virtual Environment
+# ---------------------------
+venv/
+env/
+.venv/
+
+# ---------------------------
+# Jupyter / Notebook Cache
+# ---------------------------
+.ipynb_checkpoints/
+
+# ---------------------------
+# HuggingFace / Transformer Downloads
+# ---------------------------
+~/.cache/
+~/.huggingface/
+*.bin
+*.safetensors
+
+# If models get downloaded locally
+models/
+cache/
+downloads/
+
+# ---------------------------
+# Output files
+# ---------------------------
+*.csv
+*.json
+*.txt
+outputs/
+results/
+logs/
+
+
+# If you want to exclude all datasets (optional)
+# data/
+
+# ---------------------------
+# IDE
+# ---------------------------
+.vscode/
+.idea/
+
+# ---------------------------
+# OS System Files
+# ---------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------------------------
+# Project Specific Notes / Reports
+# ---------------------------
+reports/*.docx
+*.docx
+
+# ---------------------------
+# Zip archives
+# ---------------------------
+*.zip
